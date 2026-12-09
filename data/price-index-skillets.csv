@@ -1,4 +1,42 @@
 month,maker,id,name,prev_sales,prev_median_usd,sales,median_usd,change
+2026-11,griswold,griswold-8-large_block-unknown,Griswold No. 8 Large Block Logo Skillet,53,91.00,38,99.97,0.0986
+2026-11,griswold,griswold-8-small_block-unknown,Griswold No. 8 Small Block Logo Skillet,41,65.00,35,59.00,-0.0923
+2026-11,griswold,griswold-3-small_block-unknown,Griswold No. 3 Small Block Logo Skillet,19,29.99,27,32.99,0.1000
+2026-11,griswold,griswold-8-other-unknown,Griswold No. 8 Skillet (logo not stated in listing),32,55.50,27,60.00,0.0811
+2026-11,griswold,griswold-3-large_block-unknown,Griswold No. 3 Large Block Logo Skillet,27,60.00,25,55.00,-0.0833
+2026-11,griswold,griswold-6-small_block-unknown,Griswold No. 6 Small Block Logo Skillet,25,50.00,25,58.00,0.1600
+2026-11,griswold,griswold-3-other-unknown,Griswold No. 3 Skillet (logo not stated in listing),26,31.94,23,40.00,0.2523
+2026-11,griswold,griswold-5-small_block-unknown,Griswold No. 5 Small Block Logo Skillet,16,40.00,23,40.00,0.0001
+2026-11,griswold,griswold-10-small_block-unknown,Griswold No. 10 Small Block Logo Skillet,13,165.00,22,153.75,-0.0682
+2026-11,griswold,griswold-6-other-unknown,Griswold No. 6 Skillet (logo not stated in listing),15,55.00,21,61.00,0.1091
+2026-11,griswold,griswold-6-large_block-unknown,Griswold No. 6 Large Block Logo Skillet,19,63.00,20,80.00,0.2698
+2026-11,griswold,griswold-5-other-unknown,Griswold No. 5 Skillet (logo not stated in listing),10,49.00,19,45.00,-0.0816
+2026-11,griswold,griswold-7-large_block-unknown,Griswold No. 7 Large Block Logo Skillet,14,88.00,19,88.00,0.0000
+2026-11,griswold,griswold-9-small_block-unknown,Griswold No. 9 Small Block Logo Skillet,14,77.47,19,75.99,-0.0192
+2026-11,griswold,griswold-9-other-unknown,Griswold No. 9 Skillet (logo not stated in listing),14,72.00,13,65.05,-0.0965
+2026-11,griswold,griswold-10-large_block-unknown,Griswold No. 10 Large Block Logo Skillet,6,160.25,11,200.00,0.2480
+2026-11,griswold,griswold-10-other-unknown,Griswold No. 10 Skillet (logo not stated in listing),11,175.00,11,105.50,-0.3971
+2026-11,griswold,griswold-4-large_block-unknown,Griswold No. 4 Large Block Logo Skillet,6,100.00,11,129.99,0.2999
+2026-11,griswold,griswold-5-large_block-unknown,Griswold No. 5 Large Block Logo Skillet,12,83.50,11,69.99,-0.1618
+2026-11,griswold,griswold-9-large_block-unknown,Griswold No. 9 Large Block Logo Skillet,8,145.28,11,127.95,-0.1193
+2026-11,griswold,griswold-7-small_block-unknown,Griswold No. 7 Small Block Logo Skillet,8,52.50,9,74.77,0.4242
+2026-11,griswold,griswold-8-slant-heat_ring,Griswold No. 8 Slant Logo Skillet with Heat Ring,5,145.00,9,149.00,0.0276
+2026-11,griswold,griswold-8-slant-unknown,Griswold No. 8 Slant Logo Skillet,9,239.99,8,202.00,-0.1583
+2026-11,griswold,griswold-4-other-unknown,Griswold No. 4 Skillet (logo not stated in listing),10,85.83,7,50.00,-0.4175
+2026-11,griswold,griswold-4-small_block-unknown,Griswold No. 4 Small Block Logo Skillet,8,79.50,7,55.00,-0.3082
+2026-11,griswold,griswold-7-other-unknown,Griswold No. 7 Skillet (logo not stated in listing),12,56.00,6,59.99,0.0713
+2026-11,griswold,griswold-12-large_block-heat_ring,Griswold No. 12 Large Block Logo Skillet with Heat Ring,6,263.75,5,525.00,0.9905
+2026-11,wagner,wagner-8-sidney_o-unknown,Wagner No. 8 Sidney -O- Skillet,41,37.49,31,41.00,0.0936
+2026-11,wagner,wagner-3-sidney_o-unknown,Wagner No. 3 Sidney -O- Skillet,33,17.60,24,17.00,-0.0341
+2026-11,wagner,wagner-6-sidney_o-unknown,Wagner No. 6 Sidney -O- Skillet,22,24.99,24,28.43,0.1372
+2026-11,wagner,wagner-8-other-unknown,Wagner No. 8 Skillet (logo not stated in listing),24,31.50,20,31.25,-0.0078
+2026-11,wagner,wagner-10-sidney_o-unknown,Wagner No. 10 Sidney -O- Skillet,18,49.50,19,60.00,0.2121
+2026-11,wagner,wagner-5-sidney_o-unknown,Wagner No. 5 Sidney -O- Skillet,15,30.00,15,39.99,0.3330
+2026-11,wagner,wagner-5-other-unknown,Wagner No. 5 Skillet (logo not stated in listing),6,32.23,10,29.49,-0.0847
+2026-11,wagner,wagner-6-other-unknown,Wagner No. 6 Skillet (logo not stated in listing),5,22.99,10,26.00,0.1309
+2026-11,wagner,wagner-10-other-unknown,Wagner No. 10 Skillet (logo not stated in listing),14,52.50,9,54.85,0.0449
+2026-11,wagner,wagner-8-sidney_o-smooth,Wagner No. 8 Sidney -O- Skillet Smooth Bottom,8,49.99,9,39.99,-0.2000
+2026-11,wagner,wagner-3-other-unknown,Wagner No. 3 Skillet (logo not stated in listing),5,19.99,5,14.50,-0.2746
 2026-10,griswold,griswold-8-large_block-unknown,Griswold No. 8 Large Block Logo Skillet,36,91.00,51,91.00,0.0000
 2026-10,griswold,griswold-8-small_block-unknown,Griswold No. 8 Small Block Logo Skillet,21,65.00,41,65.00,0.0000
 2026-10,griswold,griswold-8-other-unknown,Griswold No. 8 Skillet (logo not stated in listing),21,65.00,32,55.50,-0.1462
